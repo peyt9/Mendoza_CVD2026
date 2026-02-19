@@ -670,7 +670,7 @@ font-size: 18px;
 }
 
 
-.wrapper_contacts_details .contact_details{
+.wrapper_contact_details .contact_details{
   display: flex;
   flex-direction: row;
   gap: 1rem;
@@ -692,7 +692,7 @@ font-size: 18px;
 }
 .contact_info form{
   margin-top: 18rem;
-  margin-bottom: 5rem;
+  margin-bottom: 2rem;
   display: flex;
   flex-direction: column;
   gap: 5rem;
@@ -706,7 +706,6 @@ font-size: 18px;
 }
 .contact_btn{
   text-align: right;
-  margin-top: 2rem;
 }
 
 
